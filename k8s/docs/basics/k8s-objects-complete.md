@@ -760,8 +760,6 @@ This table summarizes all Kubernetes objects covered in this guide, organized fr
 | **Custom Scheduler**                   | Implements custom scheduling logic | Advanced Pod scheduling            | Schedule Pods based on custom metrics|
 | **Custom Resource Definitions (CRDs)** | Extends Kubernetes API             | Define and manage custom resources | Operator pattern                     |
 
-> **⚠️ Note on CRDs**: CRDs are an expert-level feature for extending Kubernetes. **No hands-on CRD implementation is included in Labs 01-42**. Consider an optional Lab 43 for learning CRDs.
-
 ---
 
 ## Conclusion
