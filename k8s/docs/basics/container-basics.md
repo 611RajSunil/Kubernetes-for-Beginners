@@ -55,10 +55,3 @@ That validation is useful **before** you push to a registry or reference the ima
 
 ---
 
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 04: Docker build and run](../../labmanuals/lab04-basics-docker-build-run.md) | Build images, run containers on different ports, and verify behavior before Kubernetes. |
