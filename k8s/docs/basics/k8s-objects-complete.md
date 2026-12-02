@@ -772,26 +772,4 @@ Understanding Kubernetes objects is fundamental for effectively managing cluster
 
 Start with the **Foundational Objects** (Pod, Deployment, Service), then progress through **Configuration & Storage** and **Workload Controllers**. Move to **Networking & Security** once comfortable with the basics, followed by **Advanced Patterns**. The **Expert-Level** objects (Custom Scheduler, CRDs) should be explored only after mastering all other concepts.
 
-### Optional Advanced Topic: Custom Resource Definitions (CRDs)
-
-**Note**: The current lab tutorials (Lab 01-42) do not include a hands-on implementation of Custom Resource Definitions (CRDs). CRDs are an advanced feature that allows you to extend the Kubernetes API with custom resources and implement the operator pattern.
-
-**Potential Lab 43 (Optional)**: A simple CRD implementation lab could be added to demonstrate:
-- Creating a basic CRD for a custom resource (e.g., `Application` or `DatabaseBackup`)
-- Implementing a simple controller to manage the custom resource
-- Using `kubectl` to create and manage custom resource instances
-- Understanding the operator pattern fundamentals
-
-If you're interested in learning about CRDs and extending Kubernetes, consider exploring this topic as an advanced, optional lab after completing Labs 01-42.
-
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 01: Creating pods](../../labmanuals/lab01-basics-creating-pods.md) | Pods as the foundation object and manifest structure. |
-| [Lab 02: Creating services](../../labmanuals/lab02-basics-creating-services.md) | Services, selectors, and exposing workloads. |
-| [Lab 46: YAML manifests](../../labmanuals/lab46-basics-yaml-manifests.md) | Deep dive on authoring and validating YAML for many object kinds. |
