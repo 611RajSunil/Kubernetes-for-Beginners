@@ -78,8 +78,6 @@ Production clusters involve topology choices, adding/removing nodes, upgrades, b
 
 Treat the legacy **Kubernetes Dashboard** as a reference only; upstream maintenance has wound down. Prefer current UI options documented in this repo.
 
-**Next:** [Kubernetes UIs: landscape and alternatives](../workloads/k8s-ui-alternatives.md) · [Headlamp HTML guide](../../html/k8s-ui-headlamp.html)
-
 ---
 
 ## When Kubernetes helps — and when it does not
@@ -110,23 +108,6 @@ Kubernetes underpins major managed offerings (Google GKE, AWS EKS, Microsoft AKS
 - [Kubernetes components (official)](https://kubernetes.io/docs/concepts/overview/components/)
 - [kubectl cheat sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 - [Play with Kubernetes](https://labs.play-with-k8s.com/)
-
----
-
-## Hands-On Labs
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 01: Creating pods](../../labmanuals/lab01-basics-creating-pods.md) | Pods, manifests, and basic workload concepts. |
-| [Lab 02: Creating services](../../labmanuals/lab02-basics-creating-services.md) | Services, selectors, and cluster networking basics. |
-| [Lab 03: kubectl essentials](../../labmanuals/lab03-basics-kubectl-essentials.md) | Core `kubectl` workflows for daily cluster work. |
-| [Lab 04: Docker build and run](../../labmanuals/lab04-basics-docker-build-run.md) | Container images aligned with [container basics](./container-basics.md). |
-| [Lab 05: Kind local Kubernetes](../../labmanuals/lab05-install-kind-local-kubernetes.md) | Local cluster aligned with [Kind guide](./kind-local-cluster.md). |
-| [Lab 06: Install Kubernetes with kubeadm](../../labmanuals/lab06-install-kubernetes-kubeadm.md) | Bootstrap a multi-node-style cluster; complements **§11** above. |
-| [Lab 08: Cluster administration](../../labmanuals/lab08-cluster-administration.md) | Day-2 operations and cluster-wide tasks. |
-| [Lab 46: YAML manifests](../../labmanuals/lab46-basics-yaml-manifests.md) | Hands-on practice for [YAML basics](./yaml-basics.md). |
-| [Lab 59: crictl](../../labmanuals/lab59-basics-crictl.md) | Runtime-level inspection; pairs with [crictl](./crictl.md). |
-| [Lab 60: Kubernetes APIs](../../labmanuals/lab60-basics-k8s-apis.md) | API exploration; pairs with [Kubernetes API](./k8s-apis.md). |
 
 ---
 
