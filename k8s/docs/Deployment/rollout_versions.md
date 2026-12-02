@@ -77,11 +77,3 @@ Updating `spec.template.spec.containers[0].image` (or using `kubectl set image`)
 
 ---
 
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 22: Kubernetes Deployment Strategies](../../labmanuals/lab22-deploy-deployment-strategies.md) | Deployments, Services, scaling, and rolling updates |
-| [Lab 23: Deployment Strategies and Rollouts](../../labmanuals/lab23-deploy-deployment-rollouts.md) | Rollouts, history, rollback, and rollout controls |
