@@ -260,12 +260,3 @@ Kubernetes uses version suffixes like `alpha`, `beta`, and `v1` to indicate matu
 * Use `kubectl explain` to see if fields are marked `DEPRECATED` in the schema.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 60: Kubernetes API Discovery](../../labmanuals/lab60-basics-k8s-apis.md) | Hands-on with `api-versions`, `api-resources`, `explain`, output formats (`-o wide/yaml/jsonpath`), and raw API endpoints |
-| [Lab 03: kubectl Essentials](../../labmanuals/lab03-basics-kubectl-essentials.md) | Core `kubectl` CRUD operations that build on API discovery skills |
