@@ -4,7 +4,7 @@
 
 This guide provides practical kubectl commands with explanations to help you work effectively with Kubernetes.
 
-> **Interactive version:** [kubectl Reference — Interactive HTML](../../html/kubectl-reference.html)
+<!--**Interactive version:** [kubectl Reference — Interactive HTML](../../html/kubectl-reference.html)-->
 
 ---
 
@@ -590,127 +590,6 @@ kubectl config set-cluster <cluster-name> --server=<server-url>
 # Create context
 kubectl config set-context <context-name> --cluster=<cluster> --user=<user> --namespace=<namespace>
 ```
-
----
-
-## Advanced Usage
-
-### JSONPath Examples
-
-```bash
-# Get pod IP
-kubectl get pod <pod-name> -o jsonpath='{.status.podIP}'
-
-# Get all pod names
-kubectl get pods -o jsonpath='{.items[*].metadata.name}'
-
-# Get pod and node names together
-kubectl get pods -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.spec.nodeName}{"\n"}{end}'
-
-# Get container images
-kubectl get pods -o jsonpath='{.items[*].spec.containers[*].image}'
-```
-
-### Sorting
-
-```bash
-# Sort pods by creation time
-kubectl get pods --sort-by=.metadata.creationTimestamp
-
-# Sort pods by name
-kubectl get pods --sort-by=.metadata.name
-
-# Sort nodes by CPU capacity
-kubectl get nodes --sort-by=.status.capacity.cpu
-```
-
-### Resource Quotas
-
-```bash
-# List resource quotas
-kubectl get resourcequota
-
-# Describe resource quota
-kubectl describe resourcequota <quota-name>
-
-# List limit ranges
-kubectl get limitrange
-
-# Describe limit range
-kubectl describe limitrange <limitrange-name>
-```
-
----
-
-## Quick Tips
-
-1. **Use shortcuts**: `po` for pods, `svc` for services, `deploy` for deployments, `ns` for namespaces
-   ```bash
-   kubectl get po  # same as kubectl get pods
-   ```
-
-2. **Tab completion**: Enable kubectl autocomplete
-   ```bash
-   source <(kubectl completion bash)
-   ```
-
-3. **Alias for efficiency**:
-   ```bash
-   alias k=kubectl
-   alias kg='kubectl get'
-   alias kd='kubectl describe'
-   alias kl='kubectl logs'
-   ```
-
-4. **Use `--help`**: Every command has help
-   ```bash
-   kubectl <command> --help
-   ```
-
-5. **Dry run before apply**: Always validate first
-   ```bash
-   kubectl apply -f manifest.yaml --dry-run=server
-   ```
-
-6. **Watch mode**: Use `-w` to stream changes in real-time: `kubectl get pods -w`
-
-7. **All namespaces shorthand**: `-A` is equivalent to `--all-namespaces`
-
-8. **Generate YAML templates** (imperative generators):
-   ```bash
-   kubectl run nginx --image=nginx --dry-run=client -o yaml > pod.yaml
-   kubectl create deployment web --image=nginx --dry-run=client -o yaml > deploy.yaml
-   kubectl create service clusterip my-svc --tcp=80:80 --dry-run=client -o yaml > svc.yaml
-   kubectl create configmap my-cm --from-literal=key=val --dry-run=client -o yaml > cm.yaml
-   kubectl create secret generic my-sec --from-literal=pass=s3cr3t --dry-run=client -o yaml > secret.yaml
-   ```
-
-9. **kubectl wait**: Wait for conditions before proceeding:
-   ```bash
-   kubectl wait --for=condition=available deployment/web --timeout=60s
-   kubectl wait --for=condition=ready pod -l app=web --timeout=30s
-   kubectl wait --for=delete pod/old-pod --timeout=60s
-   ```
-
-10. **kubectl cp**: Copy files to/from pods:
-    ```bash
-    kubectl cp /local/file pod-name:/remote/path
-    kubectl cp pod-name:/remote/path /local/file
-    kubectl cp pod-name:/remote/path /local/file -c container-name
-    ```
-
-11. **Custom columns syntax**:
-    ```bash
-    kubectl get pods -o custom-columns=NAME:.metadata.name,IP:.status.podIP,NODE:.spec.nodeName
-    ```
-
-12. **Combine label and field selectors**:
-    ```bash
-    kubectl get pods -l app=web --field-selector=status.phase=Running
-    ```
-
-13. **CKA exam tip**: Bookmark the official kubectl cheat sheet — it is allowed during the exam
-
 ---
 
 ## Resource Shortnames
@@ -793,18 +672,6 @@ When something goes wrong:
 5. Check resource limits: `kubectl top pods`
 6. Check node status: `kubectl get nodes`
 7. Check service endpoints: `kubectl get endpoints <service-name>`
-
----
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 03: kubectl essentials](../../labmanuals/lab03-basics-kubectl-essentials.md) | Core commands and daily workflows on a live cluster. |
-| [Lab 62: Advanced kubectl patterns](../../labmanuals/lab62-basics-kubectl-advanced.md) | JSONPath, custom-columns, patching, field-selectors, diff, debug, auth can-i. |
-| [Lab 54: Troubleshooting commands reference](../../labmanuals/lab54-ts-commands-reference.md) | Command-oriented troubleshooting drills and patterns. |
 
 ---
 
