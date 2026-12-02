@@ -175,18 +175,6 @@ If your goal is **learning Kubernetes**, Kind is one of the best starting points
 
 ---
 
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 05: Install Kind (local Kubernetes)](../../labmanuals/lab05-install-kind-local-kubernetes.md) | Step-by-step Kind install, cluster create/delete, multi-node config, and kubeconfig usage. |
-
-## Related HTML
-
-- [Kind local Kubernetes (interactive)](../../html/kind-local-kubernetes.html)
-
 ## Sources
 
 - Kind home page: https://kind.sigs.k8s.io/
