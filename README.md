@@ -32,26 +32,15 @@ You need a Kubernetes cluster to follow the labs. The recommended setup:
 - **3 Linux VMs** (1 control plane + 2 worker nodes)
 - **Ubuntu 22.04** with **2 CPU / 4 GB RAM** per VM (4 CPU / 8 GB recommended)
 - **Kubernetes 1.28+** installed via kubeadm
-- Follow [Lab 06: Kubernetes Installation with kubeadm](k8s/labmanuals/lab06-install-kubernetes-kubeadm.md)
 
-> **Note:** This repository targets standalone kubeadm clusters where you have full control-plane access. Many labs require multi-node scheduling, direct etcd access, or node-level operations that managed services (EKS, GKE, AKS) or single-node tools (minikube) do not support. For local experimentation without VMs, [Lab 05: Kind](k8s/labmanuals/lab05-install-kind-local-kubernetes.md) works for most labs except cluster administration and node-specific exercises.
+
+> **Note:** This repository targets standalone kubeadm clusters where you have full control-plane access. Many labs require multi-node scheduling, direct etcd access, or node-level operations that managed services (EKS, GKE, AKS) or single-node tools (minikube) do not support. For local experimentation without VMs, works for most labs except cluster administration and node-specific exercises.
 
 ### 3. Work Through Labs
 
 ```bash
 git clone https://github.com/devopscert202/k8sforbeginners.git
 cd k8sforbeginners
-
-# Open a lab manual
-cat k8s/labmanuals/lab01-basics-creating-pods.md
-
-# Apply the referenced YAML
-kubectl apply -f k8s/labs/basics/apache1.yaml
-
-# Observe results
-kubectl get pods -o wide
-
-# Experiment, break things, fix them, move to the next lab
 ```
 ---
 
@@ -83,20 +72,5 @@ This repository is designed for **standalone kubeadm clusters** in lab or develo
 - Some labs demonstrate intentionally insecure configurations for educational purposes
 
 Not designed for managed services (EKS, GKE, AKS) or single-node tools (minikube) — though many individual labs will work on any cluster.
-
----
-
-## Quick Links
-
-| Resource | Link |
-|----------|------|
-| Lab Manuals (start here) | [k8s/labmanuals/README.md](k8s/labmanuals/README.md) |
-| Interactive HTML catalog | [devopscert202.github.io/.../index.html](https://devopscert202.github.io/k8sforbeginners/k8s/html/index.html) |
-| kubectl reference | [k8s/docs/basics/kubectl-reference.md](k8s/docs/basics/kubectl-reference.md) |
-| YAML basics | [k8s/docs/basics/yaml-basics.md](k8s/docs/basics/yaml-basics.md) |
-| Architecture overview | [k8s/docs/basics/k8s-architecture.md](k8s/docs/basics/k8s-architecture.md) |
-| Troubleshooting | [k8s/docs/troubleshooting/k8s-issues.md](k8s/docs/troubleshooting/k8s-issues.md) |
-| Kubernetes official docs | [kubernetes.io/docs](https://kubernetes.io/docs/) |
-| kubectl cheat sheet | [kubernetes.io cheat sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/) |
 
 ---
