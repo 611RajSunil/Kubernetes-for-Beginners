@@ -190,16 +190,6 @@ DevSecOps in Kubernetes is no longer optional but a critical necessity in ensuri
 
 ---
 
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 15: Container Image Scanning with Trivy](../../labmanuals/lab15-sec-image-scanning-trivy.md) | Install Trivy, scan images and cluster resources, and interpret reports. |
-
----
-
 ## Further Reading on Kubernetes Security
 
 ### DevSecOps Tools Documentation
