@@ -245,11 +245,3 @@ Isolate tenants with per-namespace Roles and quotas:
 | `cluster-admin` | Full cluster access (superuser) |
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 11: Role-Based Access Control (RBAC)](../../labmanuals/lab11-sec-rbac-security.md) | End-to-end RBAC: create users via client certificates, Roles, RoleBindings, kubeconfig contexts, and permission validation |
