@@ -134,20 +134,6 @@ This pattern is used extensively in the RBAC lab linked below.
 
 ---
 
-## Interactive Explainer
-
-- [Kubeconfig & Contexts — Interactive HTML](../../html/kubeconfig-contexts.html) — visual walkthrough of kubeconfig structure, context switching flow, command reference, and real-world scenarios.
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 61: Kubeconfig and Context Management](../../labmanuals/lab61-basics-kubeconfig-contexts.md) | Create, switch, rename, and delete contexts; set default namespaces; merge kubeconfig files; RBAC context switching |
-| [Lab 11: Role-Based Access Control (RBAC)](../../labmanuals/lab11-sec-rbac-security.md) | Full RBAC workflow that uses context switching to test user permissions with client certificates |
-
----
 
 ## Additional Resources
 
