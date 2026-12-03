@@ -1,4 +1,4 @@
-## Deploying a Multi-Tier WordPress and MySQL Application Using Kubernetes_ Writeup
+## Deploying a Multi-Tier WordPress and MySQL Application Using Kubernetes
 
 **Objective:** To deploy a multi-tier WordPress and MySQL application using Kubernetes with specific configurations for user roles, storage, service verification, namespace restrictions, quota limits, and data management.
 **Tools required:** kubeadm, kubectl, kubelet, and containerd
