@@ -176,11 +176,3 @@ spec:
 In non-cloud Kubernetes environments, manual StorageClasses for NFS and local storage provide flexibility and control over storage resources. While these configurations require manual PV (and often server-side) setup, they are effective for on-premises clusters where dynamic provisioning is unavailable. Combining access modes with StorageClasses lets you align storage with application needs.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 39: Persistent Volumes and Advanced Storage](../../labmanuals/lab39-storage-persistent-storage.md) | PVs, PVCs, NFS-style patterns, and advanced storage practice |
