@@ -278,11 +278,3 @@ Operational checks such as `kubectl get pods -o wide`, inspecting events, and ve
 Affinity and anti-affinity encode **where** Pods may run relative to nodes and peer Pods. **Node affinity** targets node labels; **pod affinity** and **pod anti-affinity** express co-location or separation across a **topology** (hostname, zone, region). Used together, they help balance performance, isolation, and high availability.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 18: Pod Scheduling with Node and Pod Affinity](../../labmanuals/lab18-sched-affinity-antiaffinity.md) | Node and Pod affinity and anti-affinity, topology keys, and scheduling verification on a multi-node cluster. |
