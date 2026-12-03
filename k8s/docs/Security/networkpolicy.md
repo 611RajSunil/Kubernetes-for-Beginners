@@ -88,12 +88,3 @@ spec:
 - Combining **default-deny** patterns with **narrow allows** is a common zero-trust style approach in Kubernetes.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 13: Advanced Network Policies - Namespace Isolation](../../labmanuals/lab13-sec-network-policies.md) | Install or verify a policy-capable CNI and exercise allow/deny scenarios. |
-| [Lab 57: Network Policies — Pod and Application Traffic Control](../../labmanuals/lab57-sec-network-policy-advanced.md) | Deepen ingress/egress patterns and troubleshooting. |
