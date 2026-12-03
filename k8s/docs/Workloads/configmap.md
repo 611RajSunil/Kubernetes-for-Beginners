@@ -88,11 +88,3 @@ ConfigMaps provide a clean way to manage application configuration separate from
 - Avoids hardcoding configuration values in containers.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 25: ConfigMaps in Kubernetes](../../labmanuals/lab25-workload-configmaps.md) | Create ConfigMaps, inject keys as env vars, and mount configuration as volumes. |
