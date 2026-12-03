@@ -86,11 +86,3 @@ spec:
 Both containers see the same directory tree under their `mountPath`.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 38: Basic Storage Volumes in Kubernetes](../../labmanuals/lab38-storage-basic-volumes.md) | Volume fundamentals and sharing data between containers |
