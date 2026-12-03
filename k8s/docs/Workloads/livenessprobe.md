@@ -67,11 +67,3 @@ Tune **`initialDelaySeconds`**, **`periodSeconds`**, **`timeoutSeconds`**, **`su
 Liveness and readiness probes separate **“should this container be running?”** from **“should this Pod receive traffic?”**. Used well, they improve resilience and safe rollouts; misconfigured probes (too aggressive or checking the wrong signal) can cause restart loops or accidental traffic drain. Hands-on practice with probe timing and events is in the linked lab.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 9: Pod health probes](../../labmanuals/lab09-pod-health-probes.md) | Configure liveness and readiness probes, observe failures and restarts, and interpret Pod events. |
