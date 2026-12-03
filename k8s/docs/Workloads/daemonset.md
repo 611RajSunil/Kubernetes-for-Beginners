@@ -78,11 +78,3 @@ In practice you verify a DaemonSet by checking that Pod count matches the number
 Use a DaemonSet when you need **consistent per-node execution** rather than a fixed replica count independent of node count.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 26: DaemonSets](../../labmanuals/lab26-workload-daemonsets.md) | Deploy and inspect DaemonSets, relate Pods to nodes, and practice updates on a multi-node cluster. |
