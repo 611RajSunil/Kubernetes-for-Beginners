@@ -102,11 +102,3 @@ Standard five-field cron syntax:
 4. Automating certificate renewals.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 29: CronJobs](../../labmanuals/lab29-workload-cronjobs.md) | Create CronJobs, observe Job creation, and explore schedules and history limits. |
