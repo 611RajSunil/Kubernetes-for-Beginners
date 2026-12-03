@@ -64,11 +64,3 @@ spec:
 Files appear as `/etc/secrets/username` and `/etc/secrets/password`. For production, integrate with a secret manager or CSI driver where possible instead of long-lived static Secrets in Git.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 47: Workload Secrets](../../labmanuals/lab47-workload-secrets.md) | Create Secrets and use them in Pods |
