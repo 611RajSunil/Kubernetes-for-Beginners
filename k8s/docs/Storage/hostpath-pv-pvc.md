@@ -112,12 +112,3 @@ When defining PVs and PVCs, **access modes** describe how a volume may be mounte
 | **ReadWriteOncePod** | No (one pod RW)         | N/A                | CSI / newer plugins          |
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 38: Basic Storage Volumes in Kubernetes](../../labmanuals/lab38-storage-basic-volumes.md) | emptyDir, hostPath, and sharing data between containers |
-| [Lab 39: Persistent Volumes and Advanced Storage](../../labmanuals/lab39-storage-persistent-storage.md) | PVs, PVCs, and persistent storage patterns |
