@@ -187,11 +187,3 @@ Typical signals when placement fails:
 - **Labels** are the shared foundation; scheduling always considers the full constraint set.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 17: Pod Scheduling with NodeSelector](../../labmanuals/lab17-sched-nodeselector.md) | Hands-on scheduling with node labels and selectors |
