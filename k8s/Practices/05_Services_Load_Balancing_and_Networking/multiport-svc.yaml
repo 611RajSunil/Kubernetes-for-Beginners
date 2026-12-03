@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: openshift
+spec:
+  selector:
+     app: openshift
+  ports:
+    - name: port1
+      protocol: TCP
+      port: 18080
+      targetPort: 8080
+    - name: port2
+      protocol: TCP
+      port: 18888
+      targetPort: 8888
