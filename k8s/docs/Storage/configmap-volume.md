@@ -64,11 +64,3 @@ spec:
 Under `/etc/config`, Kubernetes creates files named `database_url` and `api_key` with the corresponding values. Prefer **Secrets** (or external secret stores) for credentials rather than plain ConfigMaps.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 25: Workload ConfigMaps](../../labmanuals/lab25-workload-configmaps.md) | Create ConfigMaps and wire them into workloads |
