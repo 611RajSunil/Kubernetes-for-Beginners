@@ -1,0 +1,14 @@
+matchLabels:
+  app: myhttpd
+  strategy: {}
+  template: null
+  metadata:
+    creationTimestamp: null
+    labels: null
+    app: myhttpd
+spec:
+  containers:
+    - image: docker.io/httpd
+  name: httpd
+  resources: {}
+  status: {}
