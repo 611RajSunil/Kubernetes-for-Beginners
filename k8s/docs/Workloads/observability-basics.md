@@ -394,17 +394,6 @@ spec:
 
 ---
 
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 36: Metrics Server](../../labmanuals/lab36-observe-metrics-server.md) | Deploy or verify Metrics Server, use `kubectl top`, explore the Metrics API, and relate metrics to HPA behavior. |
-| [Lab 30: Horizontal Pod Autoscaling](../../labmanuals/lab30-workload-hpa.md) | Use resource metrics from the Metrics API with HPA for CPU- and memory-driven scaling. |
-
----
-
 ## Additional resources
 
 - [Prometheus Documentation](https://prometheus.io/docs/)
