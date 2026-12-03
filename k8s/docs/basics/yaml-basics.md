@@ -427,16 +427,6 @@ Fix the file (or revert from git), validate with **client dry-run**, apply when 
 
 ---
 
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 46: YAML manifests deep dive](../../labmanuals/lab46-basics-yaml-manifests.md) | Uses `k8s/labs/yaml-lab/` manifests and break-and-fix exercises for real-world YAML skills. |
-
----
-
 ## Further reading
 
 - [Kubernetes configuration overview](https://kubernetes.io/docs/concepts/configuration/overview/)
