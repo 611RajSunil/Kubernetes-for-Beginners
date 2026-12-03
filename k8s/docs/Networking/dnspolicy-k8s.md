@@ -92,12 +92,3 @@ spec:
 - Use **`dnsPolicy: None`** with **`dnsConfig`** when you need resolver settings that the cluster default cannot express (custom upstreams, search lists, or options).
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 45: DNS Configuration in Kubernetes](../../labmanuals/lab45-net-dns-configuration.md) | DNS policies, custom `dnsConfig`, and host aliases for Pods. |
-| [Lab 56: CoreDNS — Kubernetes DNS Deep Dive](../../labmanuals/lab56-net-coredns.md) | CoreDNS architecture, records, and cluster DNS troubleshooting. |
