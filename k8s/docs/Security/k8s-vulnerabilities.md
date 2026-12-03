@@ -247,12 +247,3 @@ Scan → Triage → Prioritize → Fix → Verify → Monitor
 Kubernetes security is not a one-time setup — it is a continuous practice spanning the cluster, its configuration, the images it runs, and the CI/CD pipelines that deliver them. By understanding where vulnerabilities hide (cluster components, RBAC misconfigurations, container images, supply chain), choosing the right scanning tools, and building remediation into your workflow, you significantly reduce the attack surface and respond faster when new threats emerge.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 15: Container Image Scanning with Trivy](../../labmanuals/lab15-sec-image-scanning-trivy.md) | Install Trivy, scan container images and cluster resources, interpret severity reports, and integrate scanning into workflows |
-| [Lab 16: Pod Security Standards & Admission Control](../../labmanuals/lab16-sec-pod-security-standards.md) | Enforce pod security profiles (`restricted`, `baseline`) to block privileged containers and reduce workload risk |
