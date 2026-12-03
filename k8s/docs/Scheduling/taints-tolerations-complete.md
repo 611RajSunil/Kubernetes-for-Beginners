@@ -449,13 +449,3 @@ Always test taint and toleration configurations in non-production environments f
 5. **Testing and Staging Environments**: Taint testing nodes with `testing:NoSchedule` to prevent production workload interference
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 20: Pod Scheduling with Taints and Tolerations](../../labmanuals/lab20-sched-taints-tolerations.md) | Guided exercises for taints, tolerations, and scheduling behavior |
-
-This comprehensive guide provides you with a thorough understanding of taints and tolerations in Kubernetes. By using these features effectively, you can control the distribution of workloads based on node conditions and cluster resource requirements, ensuring optimal resource utilization and workload isolation.
