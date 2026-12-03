@@ -68,14 +68,3 @@ Kubernetes does not rely on a single "policy engine." Instead, it combines API o
 | Pod disruption budget | Min available during voluntary disruption | Namespace |
 
 ---
-
-## Hands-on labs
-
-| Lab | Topic |
-|-----|--------|
-| [Lab 11: RBAC and security](../../labmanuals/lab11-sec-rbac-security.md) | Roles, bindings, and API access patterns. |
-| [Lab 12: Security context](../../labmanuals/lab12-sec-security-context.md) | Pod and container security settings. |
-| [Lab 13: Network policies](../../labmanuals/lab13-sec-network-policies.md) | Ingress/egress and label-based traffic control. |
-| [Lab 14: OPA Gatekeeper](../../labmanuals/lab14-sec-opa-gatekeeper.md) | Admission-time constraints with Gatekeeper. |
-| [Lab 16: Pod security standards](../../labmanuals/lab16-sec-pod-security-standards.md) | Namespace labels and Pod Security Admission (PSA). |
-| [Lab 37: Resource quotas and limits](../../labmanuals/lab37-resmgmt-resource-quotas-limits.md) | Quotas, limits, and admission behavior when caps are hit. |
