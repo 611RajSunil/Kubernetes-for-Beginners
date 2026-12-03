@@ -67,11 +67,3 @@ spec:
 - **404 or wrong backend**: Check path `pathType`, Service name/port, and Endpoints behind the Service.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 35: Ingress Controllers and HTTP Routing](../../labmanuals/lab35-net-ingress.md) | Deploy a controller, define Ingress rules, TLS, and verify HTTP/HTTPS routing. |
