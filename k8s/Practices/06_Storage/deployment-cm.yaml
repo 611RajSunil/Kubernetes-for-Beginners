@@ -1,0 +1,8 @@
+kind: ConfigMap 
+apiVersion: v1 
+metadata: 
+  name: deployment-configmap 
+data: 
+  # Configuration values can be set as key-value properties 
+  database: httpd 
+  database_uri: http://localhost

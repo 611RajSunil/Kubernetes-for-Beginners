@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  creationTimestamp: null
+  labels:
+    app: myhttpd
+  name: myhttpd
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: myhttpd
+  strategy: {}
+  template:
+      metadata:
+        creationTimestamp: null
+        labels:
+          app: myhttpd
+      spec:
+        containers:
+        - image: docker.io/httpd
+          name: httpd
+          volumeMounts:
+          - name: config-volume
+            mountPath: /tmp/myenvs/
+        volumes:     # This should be inside the spec section under template
+        - name: config-volume
+          configMap:
+            name: deployment-configmap
+        restartPolicy: Always
+status: {}

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: httpd-vol
+spec:
+  containers:
+  - image: docker.io/httpd
+    name: httpd-container
+    volumeMounts:
+    - mountPath: /data
+      name: httpd-volume
+  volumes:
+  - name: httpd-volume
+    hostPath:
+      path: /tmp/data
