@@ -95,11 +95,3 @@ endpoints:
 - **Custom slice not associated**: Validate the `kubernetes.io/service-name` label, `addressType`, and that the parent Service exists and matches the intended routing pattern.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 58: EndpointSlices — Scalable Endpoint Management](../../labmanuals/lab58-net-endpointslices.md) | Inspect auto-generated slices, custom EndpointSlices, and troubleshooting. |
