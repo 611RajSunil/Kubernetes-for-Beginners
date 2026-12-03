@@ -81,11 +81,3 @@ spec:
 | **Named ports** | Reduce coupling to numeric ports and align Services, probes, and Ingress. |
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 34: Multi-Port Services in Kubernetes](../../labmanuals/lab34-net-multi-port-services.md) | Build multi-port Pods and Services, verify NodePort access, and explore naming conventions. |
