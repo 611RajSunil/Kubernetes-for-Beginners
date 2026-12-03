@@ -2,12 +2,12 @@
 
 A practical introduction to YAML for learners who are new to the format and need to read, write, and fix manifests used in this repository’s labs.
 
-**Interactive HTML (same content, visual layout):**
+<!--**Interactive HTML (same content, visual layout):**
 
 - [Part 1 — Syntax and structure](../../html/yaml-k8s-part1-syntax.html)
 - [Part 2 — Kubernetes objects, editing, and workflows](../../html/yaml-k8s-part2-objects-editing.html)
 - [Part 3 — Editors, validation, and troubleshooting](../../html/yaml-k8s-part3-tools-troubleshooting.html)
-- [Catalog home (all HTML guides)](../../html/index.html)
+- [Catalog home (all HTML guides)](../../html/index.html)-->
 
 ---
 
