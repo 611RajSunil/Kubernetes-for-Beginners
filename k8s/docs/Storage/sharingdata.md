@@ -94,11 +94,3 @@ spec:
 - **Not shared across nodes**: If the Pod moves, the volume is new and empty on the new node.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 38: Basic Storage Volumes in Kubernetes](../../labmanuals/lab38-storage-basic-volumes.md) | emptyDir, hostPath, and sharing data between containers |
