@@ -97,12 +97,3 @@ Many teams use **managed file services** (for example Amazon EFS, Azure Files, G
 - Use **encryption in transit/at rest** and **RBAC** on Secrets and shared volumes per your security model.
 
 ---
-
-## Hands-On Labs
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 38: Basic Storage Volumes in Kubernetes](../../labmanuals/lab38-storage-basic-volumes.md) | Core volume types and data sharing in Pods |
-| [Lab 39: Persistent Volumes and Advanced Storage](../../labmanuals/lab39-storage-persistent-storage.md) | PVs, PVCs, NFS-oriented patterns, and advanced storage |
-
----
