@@ -76,11 +76,3 @@ Operational commands and exec-based checks are covered in the lab manual.
 | `fsGroup`                      | Group ownership for projected volumes                   |
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 12: Pod Security Context](../../labmanuals/lab12-sec-security-context.md) | Apply, inspect, and validate pod and container security contexts. |
