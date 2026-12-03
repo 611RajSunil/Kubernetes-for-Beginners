@@ -1,0 +1,22 @@
+apiVersion: templates.gatekeeper.sh/v1beta1 
+kind: ConstraintTemplate 
+metadata: 
+  name: musthaveprefix 
+spec: 
+  crd: 
+    spec: 
+      names: 
+        kind: MustHavePrefix 
+  targets: 
+    - target: admission.k8s.gatekeeper.sh 
+      rego: | 
+        package musthaveprefix 
+ 
+        violation[{"msg": msg}] { 
+          input.review.object.kind == "Namespace" 
+          name := input.review.object.metadata.name 
+ 
+          # Check if the namespace starts with "prod-" 
+          not startswith(name, "prod-") 
+          msg := sprintf("Namespace name %v must start with 'prod-'", [name]) 
+        }

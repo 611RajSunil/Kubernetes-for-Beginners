@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: excessive-cpu-pod
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+    resources:
+      limits:
+        cpu: "600m"  # This exceeds the 500m limit defined in the policy 
+        memory: "128Mi"

@@ -1,0 +1,12 @@
+apiVersion: v1 
+kind: Pod 
+metadata: 
+  name: valid-pod 
+spec: 
+  containers: 
+  - name: nginx 
+    image: nginx 
+    resources: 
+      limits: 
+        cpu: "400m"  # This is within the allowed limit 
+        memory: "128Mi"  # This is within the allowed limit

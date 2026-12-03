@@ -1,0 +1,4 @@
+apiVersion: v1 
+kind: Namespace 
+metadata: 
+  name: prod-environment  # This starts with "prod-", so it should be accepted

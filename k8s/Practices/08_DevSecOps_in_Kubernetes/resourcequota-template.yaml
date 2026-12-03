@@ -1,0 +1,31 @@
+apiVersion: templates.gatekeeper.sh/v1beta1 
+kind: ConstraintTemplate 
+metadata: 
+  name: resourcelimits 
+spec: 
+  crd: 
+    spec: 
+      names: 
+        kind: ResourceLimits 
+  targets: 
+    - target: admission.k8s.gatekeeper.sh 
+      rego: | 
+        package resourcelimits 
+ 
+        violation[{"msg": msg}] { 
+          input.review.object.kind == "Pod" 
+          limits := input.review.object.spec.containers[_].resources.limits 
+           
+          # Check CPU limit 
+          limits.cpu > "500m" 
+          msg := sprintf("CPU limit exceeds the allowed maximum: %v", [limits.cpu]) 
+        } 
+ 
+        violation[{"msg": msg}] { 
+          input.review.object.kind == "Pod" 
+          limits := input.review.object.spec.containers[_].resources.limits 
+           
+          # Check memory limit 
+          limits.memory > "256Mi" 
+          msg := sprintf("Memory limit exceeds the allowed maximum: %v", [limits.memory]) 
+        }
