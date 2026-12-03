@@ -129,13 +129,3 @@ Efficient troubleshooting is crucial to maintaining a healthy Kubernetes network
 With the foundational background provided, explore these topics in detail to gain a thorough understanding of Kubernetes networking.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 13: Advanced Network Policies — Namespace Isolation](../../labmanuals/lab13-sec-network-policies.md) | Namespace-scoped NetworkPolicies and multi-tenant-style isolation patterns. |
-| [Lab 44: Gateway API — Next Generation Ingress](../../labmanuals/lab44-net-gateway-api.md) | Gateway API resources, HTTPRoute, and traffic management beyond classic Ingress. |
-| [Lab 52: Network Troubleshooting](../../labmanuals/lab52-ts-networking.md) | Diagnose Service, DNS, policy, and connectivity issues in a cluster. |
