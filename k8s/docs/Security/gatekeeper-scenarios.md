@@ -329,11 +329,3 @@ spec:
 OPA Gatekeeper turns Kubernetes policy into code — ConstraintTemplates define the logic, Constraints deploy it, and the webhook enforces it at admission time. Whether you need label governance, resource caps, naming conventions, or security baselines, the ConstraintTemplate + Constraint pattern scales from a single rule to hundreds of policies across a multi-team cluster. Start in `dryrun` mode, iterate on Rego, and graduate to `deny` when the policy is proven.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 14: OPA Gatekeeper — Policy Enforcement](../../labmanuals/lab14-sec-opa-gatekeeper.md) | Install Gatekeeper via Helm, author ConstraintTemplates and Constraints, test compliant and non-compliant resources, and validate enforcement end to end |
