@@ -302,14 +302,3 @@ spec:
 5. **Compliance** — Required node affinity to allowed regions or environments.
 
 ---
-
-## Hands-On Labs
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 17: Pod Scheduling with NodeSelector](../../labmanuals/lab17-sched-nodeselector.md) | Node labels and nodeSelector-style scheduling |
-| [Lab 18: Pod Scheduling with Node and Pod Affinity](../../labmanuals/lab18-sched-affinity-antiaffinity.md) | Node and Pod affinity / anti-affinity |
-| [Lab 19: Pod Scheduling with PriorityClass](../../labmanuals/lab19-sched-priorityclass.md) | Pod priority and preemption |
-| [Lab 20: Pod Scheduling with Taints and Tolerations](../../labmanuals/lab20-sched-taints-tolerations.md) | Taints, tolerations, and dedicated nodes |
-
-Together, these labs reinforce the behaviors described in this guide for both exam preparation and production clusters.
