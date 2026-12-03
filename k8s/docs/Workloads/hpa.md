@@ -103,11 +103,3 @@ When load drops after a spike, expect a **gradual** decrease in replicas rather 
 HPA automates horizontal scaling from observed metrics. It depends on **meaningful resource requests**, a working **metrics pipeline**, and sensible **min/max** bounds. Load generation, `kubectl get hpa`, and verification steps belong in hands-on labs rather than in this reference page.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 30: Horizontal Pod Autoscaler](../../labmanuals/lab30-workload-hpa.md) | Install prerequisites, configure HPA, generate load, and observe scale-up and scale-down. |
