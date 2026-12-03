@@ -92,11 +92,3 @@ spec:
 | `kubectl uncordon` | Mark node schedulable again                         | Allows new pods to be scheduled                     | After maintenance completes       |  
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 08: Cluster Administration with kubeadm](../../labmanuals/lab08-cluster-administration.md) | Node operations, cluster admin tasks, and related kubectl practice |
