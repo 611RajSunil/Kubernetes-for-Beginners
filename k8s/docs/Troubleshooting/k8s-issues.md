@@ -493,22 +493,6 @@ Concise answers for patterns that span multiple layers:
 
 ---
 
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 49: Cluster and Control Plane Troubleshooting](../../labmanuals/lab49-ts-cluster-control-plane.md) | API server, etcd, scheduler, and control-plane debugging |
-| [Lab 50: Troubleshooting Pod Failures](../../labmanuals/lab50-ts-pod-failures.md) | Image pull, crash loops, and pod lifecycle issues |
-| [Lab 51: Kubelet and Node Troubleshooting](../../labmanuals/lab51-ts-kubelet-node.md) | Node readiness, kubelet, and runtime on workers |
-| [Lab 52: Network Troubleshooting](../../labmanuals/lab52-ts-networking.md) | Services, DNS, and cluster networking |
-| [Lab 53: Workload and Application Debugging](../../labmanuals/lab53-ts-workload-debugging.md) | Deployments, probes, and application-level diagnosis |
-| [Lab 54: Troubleshooting Commands Practice](../../labmanuals/lab54-ts-commands-reference.md) | `kubectl` debugging command drills |
-| [Lab 55: CKA Troubleshooting Practice Scenarios](../../labmanuals/lab55-ts-cka-scenarios.md) | Exam-style troubleshooting scenarios |
-
----
-
 ## Additional reading
 
 - [Kubernetes documentation](https://kubernetes.io/docs/home/)
@@ -517,7 +501,3 @@ Practice these concepts with guided lab exercises:
 - [CKA certification](https://www.cncf.io/certification/certified-kubernetes-administrator/)
 
 ---
-
-## Why this skill matters
-
-Narrowing failures from symptoms to root cause is a core platform skill. The CKA exam stresses cluster, workload, and networking recovery. Repeated practice on real clusters (see the labs above) builds fluency with `describe`, events, logs, and node-level tools under pressure.
