@@ -84,12 +84,3 @@ Exact results depend on which namespaces have policies and whether Services, Nod
 This pattern demonstrates **namespace-scoped trust**: fine-grained control over who may connect to workloads without listing every remote Pod by label. Combine with explicit egress policies, DNS allowances, and observability when hardening production clusters.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 13: Advanced Network Policies - Namespace Isolation](../../labmanuals/lab13-sec-network-policies.md) | Create and verify NetworkPolicies on a cluster with a supporting CNI. |
-| [Lab 57: Network Policies — Pod and Application Traffic Control](../../labmanuals/lab57-sec-network-policy-advanced.md) | Explore richer ingress/egress and application-level rules. |
