@@ -128,11 +128,3 @@ spec:
 Once a PVC **binds** to the PV, Pods that reference the claim receive the same underlying NFS export. To validate behavior in a cluster, check PVC status, Pod events, and mount tables inside the container. Multiple Pods can share one PVC only when access modes and the storage backend allow it; for strict isolation, use separate claims or RWO backends.
 
 ---
-
-## Hands-On Labs
-
-Practice these concepts with guided lab exercises:
-
-| Lab | Description |
-|-----|-------------|
-| [Lab 39: Persistent Volumes and Advanced Storage](../../labmanuals/lab39-storage-persistent-storage.md) | PVs, PVCs, NFS-oriented workflows, and related storage practice |
